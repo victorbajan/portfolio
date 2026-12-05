@@ -3,7 +3,7 @@ title: Space Tech Expo Europe trip
 context: Bremen · 2026
 order: 2
 summary: As student representatives, we organised a class trip to Space Tech Expo Europe in Bremen to see the space industry up close.
-stack: [Event organisation, Student representative, Space industry, Networking]
+stack: [Event organisation, Space industry, Networking]
 url: ""
 ---
 From studying space technology to seeing the industry first-hand. 🛰️
