@@ -3,7 +3,6 @@ title: Roller Screw
 context: Side project · 2024
 order: 2
 summary: A 3D printed roller screw designed as an alternative linear actuator.
-stack: [Tag, Tag, Tag]
 url: ""
 ---
 I wanted to challenge myself to design a roller screw that can be 3D printed. The idea is a real linear actuator that is fully 3D printed.

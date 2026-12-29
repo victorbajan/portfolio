@@ -3,7 +3,6 @@ title: NeoSpace Challenge
 context: Luxembourg · 2026
 order: 1
 summary: Our team, Orbital Detector, won the regulatory category with a microsatellite concept to detect small space debris in low Earth orbit.
-stack: [Space debris, Microsatellite, CONOPS, Business plan]
 url: ""
 ---
 Small debris. Big challenge. Winning idea. 🛰️

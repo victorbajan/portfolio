@@ -7,11 +7,6 @@ layout: base.njk
     <p class="eyebrow">{{ section }} / {{ context }}</p>
     <h1 class="section-title">{{ title }}</h1>
     {% if summary %}<p class="reading">{{ summary }}</p>{% endif %}
-    {% if stack.length %}
-    <ul class="tags entry-tags">
-      {% for item in stack %}<li>{{ item }}</li>{% endfor %}
-    </ul>
-    {% endif %}
     <div class="entry-body prose">{{ content | safe }}</div>
     {% if url %}
     <div class="actions">

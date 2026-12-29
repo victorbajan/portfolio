@@ -3,7 +3,6 @@ title: Car Aro Restoration
 context: Vintage car restoration · 2026
 order: 1
 summary: Restoration of my Aro 10.4 off-roader, .
-stack: [Tag, Tag, Tag]
 url: ""
 ---
 One of my dream cars is an ARO 10.4, a small off-roader build during communist times in Romania. My family comes from a town where these cars were build.

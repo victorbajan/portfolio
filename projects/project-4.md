@@ -3,7 +3,6 @@ title: Connected Spiral Infill
 context: Side project · 2026
 order: 4
 summary: A slicer toolpath that prints each solid 3D-print layer as one continuous spiral, with fewer starts and retractions.
-stack: [Python, OrcaSlicer, OSQP, G-code]
 url: ""
 ---
 Solid top and bottom layers of a 3D print are usually filled with many separate lines or loops. Each one needs a start, a stop and often a retraction, and those are where blobs, seams and stringing come from. I wanted to see if the whole area could be printed as **one continuous spiral** that starts in the middle and winds out to the walls, with as few stops as possible.
