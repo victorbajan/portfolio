@@ -6,11 +6,6 @@ layout: base.njk
   <p class="card-index">{{ index if index > 9 else "0" ~ index }} / {{ project.data.context }}</p>
   <h3 class="card-title"><a class="card-cover" href="{{ project.url }}">{{ project.data.title }}</a></h3>
   {% if project.data.summary %}<p class="card-body">{{ project.data.summary }}</p>{% endif %}
-  {% if project.data.stack.length %}
-  <ul class="tags">
-    {% for item in project.data.stack %}<li>{{ item }}</li>{% endfor %}
-  </ul>
-  {% endif %}
   <span class="link-arrow card-link" aria-hidden="true">{{ linkLabel }}</span>
 </article>
 {%- endmacro -%}
